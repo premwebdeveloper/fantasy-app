@@ -1,0 +1,28 @@
+# =========================================
+# Laravel + Docker Project Git Ignore
+# =========================================
+
+# Laravel vendor and environment files
+backend/vendor/
+backend/node_modules/
+backend/storage/
+backend/bootstrap/cache/
+backend/.env
+backend/.phpunit.result.cache
+backend/public/storage
+backend/.idea/
+backend/.vscode/
+
+# Composer / NPM lock files (optional to ignore)
+# backend/composer.lock
+# backend/package-lock.json
+
+# Docker files
+*.log
+.env
+docker-compose.override.yml
+.docker/
+
+# System files
+.DS_Store
+Thumbs.db
